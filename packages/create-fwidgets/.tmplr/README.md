@@ -3,18 +3,7 @@
 This plugin was generated using the [fwidgets](https://github.com/fwextensions/fwidgets) library.
 
 
-## Install
-
-Rather than installing this package on its own, it's easiest to run this command:
-
-```shell
-$ npx tmplr fwextensions/fwidgets/plugin
-$ cd {{ tmplr.pluginName | kebab-case }}
-$ npm install
-```
-
-
-## Usage
+## Customizing the sample plugin code
 
 Once the plugin skeleton has been created and all its dependencies installed, open the `package.json` file and edit this section to make sure the `id` and `name` have been set to your liking:
 
@@ -28,7 +17,7 @@ Once the plugin skeleton has been created and all its dependencies installed, op
 
 Then open a terminal and execute `npm run dev` to start a process that rebuilds the plugin whenever files in the `src` directory change.  (The template uses the excellent [`create-figma-plugin`](https://github.com/yuanqing/create-figma-plugin) tool to build and package the plugin.)
 
-In Figma, go to *Plugins > Development > Import plugin from manifest...* and select the `manifest.json` file that has been generated in the root directory.  Run your new plugin to see its sample code ask for a color, then a number of rectangles to create, and finally a confirmation before creating the colored rectangles and copying their bounding boxes to the clipboard as JSON.
+In Figma, go to *Plugins > Development > Import plugin from manifest...* and select the `manifest.json` file that has been generated in your plugin's directory.  Run your new plugin to see the sample code ask for a color, then a number of rectangles to create, and finally a confirmation before creating the colored rectangles and copying their bounding boxes to the clipboard as JSON.
 
 
 ### Awaiting user input
@@ -39,7 +28,7 @@ A typical use of the API looks like this:
 
 ```typescript
 // main.ts
-import fwidgets from "fwidgets/main";
+import fwidgets from "fwidgets";
 
 export default fwidgets(async ({ input, output, ui }) => {
   // ...
@@ -49,6 +38,7 @@ export default fwidgets(async ({ input, output, ui }) => {
     maximum: 10,
     integer: true
   });
+  // use the count value in a Figma API call
 });
 ```
 
@@ -67,4 +57,4 @@ Try changing one of the strings that supplies a UI label and save the file to re
 
 That's it! The whole workflow is basically just adding some code inside the call to `fwidgets()` in `main.ts`, saving the file, and then testing the plugin in Figma.
 
-Note that you shouldn't edit the `ui.tsx` file, which is there just to set up the Preact code that listens for calls from the main thread and to then render the requested UI element.  (If you know what you're doing, you could add some static elements around the core `<Fwidgets />` component, but that's left as an exercise for the reader.)
+Note that you shouldn't edit the one-line `ui.tsx` file, which is there just to set up the Preact code that listens for calls from the main thread and then renders the requested UI element.  (If you know what you're doing, you could import `<Fwidgets>` from `fwidgets/ui` and `render()` from `@create-figma-plugin/ui`, and then render some static components around it, but that's left as an exercise for the reader.)

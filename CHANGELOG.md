@@ -1,7 +1,19 @@
 # Changelog
 
-## [0.1.0](https://github.com/fwextensions/fwidgets/compare/create-fwidgets@0.0.3...0.1.0) (2024-01-08)
+## [0.1.1](https://github.com/fwextensions/fwidgets/compare/0.1.0...0.1.1) (2024-03-10)
 
+### Fixes
+
+- Add index.ts to files list in package.json ([caaa194](https://github.com/fwextensions/fwidgets/commit/caaa194167f4332c6792cc9fbd32e5b843b28a6a))
+
+
+### Chores
+
+- Update `typescript`, `plugin-typings`, `dotenv-cli`, `release-it` and `preact` ([18e12d2](https://github.com/fwextensions/fwidgets/commit/18e12d2d537e70392adf5b71e09818635c5d9759))
+
+
+
+## [0.1.0](https://github.com/fwextensions/fwidgets/compare/0.0.3...0.1.0) (2024-01-08)
 
 ### Features
 
@@ -16,8 +28,9 @@
 
 - Update `classnames`, `typescript`, `plugin-typings` and `release-it` ([ae6238c](https://github.com/fwextensions/fwidgets/commit/ae6238c5aee38ffc663b0e758841c614d54a88c0))
 
-## [0.0.3](https://github.com/fwextensions/fwidgets/compare/0.0.2...0.0.3) (2023-12-06)
 
+
+## [0.0.3](https://github.com/fwextensions/fwidgets/compare/0.0.2...0.0.3) (2023-12-06)
 
 ### Features
 
@@ -39,7 +52,6 @@
 
 
 ## [0.0.2](https://github.com/fwextensions/fwidgets/compare/0.0.1...0.0.2) (2023-11-18)
-
 
 ### Chores
 
