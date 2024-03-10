@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/fwextensions/fwidgets#readme",
   "files": [
+    "index.ts",
     "shared",
     "main",
     "ui"
