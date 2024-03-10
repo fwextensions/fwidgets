@@ -1,7 +1,7 @@
 {
   "name": "create-fwidgets",
   "version": "0.0.4",
-  "description": "Create a Figma plugin using the fwidgets package.",
+  "description": "Create a Figma plugin using the fwidgets UI package.",
   "keywords": [
     "figma",
     "plugin",
@@ -21,6 +21,7 @@
     "create-fwidgets": "bin.js"
   },
   "scripts": {
+    "prepack": "node scripts/prepack.mjs",
     "release": "release-it"
   },
   "devDependencies": {
