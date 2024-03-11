@@ -3,7 +3,7 @@
 This plugin was generated using the [fwidgets](https://github.com/fwextensions/fwidgets) library.
 
 
-## Customizing the sample plugin code
+## Customize the sample plugin
 
 Once the plugin skeleton has been created and all its dependencies installed, open the `package.json` file and edit this section to make sure the `id` and `name` have been set to your liking:
 
