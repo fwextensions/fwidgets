@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.6](https://github.com/fwextensions/fwidgets/compare/create-fwidgets@0.0.5...create-fwidgets@0.0.6) (2024-03-11)
+
+
+### Fixes
+
+- Make the package.json template in sync with the plugin ([ab5cbce](https://github.com/fwextensions/fwidgets/commit/ab5cbcea77d652c2a378995f3d25abdb284e8d3e))
+
 ## [0.0.5](https://github.com/fwextensions/fwidgets/compare/create-fwidgets@0.0.4...create-fwidgets@0.0.5) (2024-03-11)
 
 ### Fixes
