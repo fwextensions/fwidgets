@@ -1,6 +1,6 @@
 {
   "name": "create-fwidgets",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Create a Figma plugin using the fwidgets UI package.",
   "keywords": [
     "figma",

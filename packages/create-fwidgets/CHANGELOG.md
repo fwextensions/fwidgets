@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.5](https://github.com/fwextensions/fwidgets/compare/create-fwidgets@0.0.4...create-fwidgets@0.0.5) (2024-03-11)
+
+
+### Fixes
+
+- Create template package.json file from plugin package ([caf445f](https://github.com/fwextensions/fwidgets/commit/caf445ff89ef5eb44717df4880ea95a75eb11478))
+- Update the exported plugin README.md to match the repo's ([1cc2b5a](https://github.com/fwextensions/fwidgets/commit/1cc2b5a95a2b0563f3f70a2e836bd230512ef53d))
+
 ## [0.0.4](https://github.com/fwextensions/fwidgets/compare/create-fwidgets@0.0.3...create-fwidgets@0.0.4) (2024-01-07)
 
 
