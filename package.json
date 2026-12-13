@@ -20,5 +20,8 @@
     "create-fwidgets:release": "npm run release -w create-fwidgets",
     "plugin:build": "npm run build -w plugin",
     "plugin:dev": "npm run dev -w plugin"
+  },
+  "devDependencies": {
+    "@tanstack/oracles": "^0.0.7"
   }
 }
